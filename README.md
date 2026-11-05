@@ -1,6 +1,6 @@
 # Re-Fresh.Earth
 
-**1st place, NASA Space Apps Challenge 2025 — Málaga.**
+**1st place, NASA Space Apps Challenge Málaga 2025.**
 
 Re-Fresh.Earth is a proof of concept for a predictive climate platform for cities. Planners and citizens
 place green zones on a 3D model of Málaga and see how they change local temperature, on top of
@@ -22,10 +22,10 @@ real NASA satellite data.
 2. **Rendering.** Next.js and React Three Fiber draw the city model and colour each grid cell by temperature.
 3. **Cooling model.** In this proof of concept, the temperature drop around a green zone is an approximation
    (up to -5 °C, falling to zero with distance).
-4. **Machine-learning design.** The technical documentation describes the full model: Landsat thermal data aligned
+4. **Machine-learning design (not built).** The technical documentation describes the planned model: Landsat thermal data aligned
    with HLS vegetation indices (NDVI, EVI, SAVI) on a 30 m grid, a Random Forest trained with spatial
-   cross-validation, and predictions of temperature for new green areas. Connecting this trained model to the
-   simulator is the next step.
+   cross-validation, and predictions of temperature for new green areas. This model has not been built, so the
+   simulator uses the approximation above.
 
 ## Stack
 
