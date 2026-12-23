@@ -3,23 +3,23 @@
   "stats": {
     "averageTemp": {
       "value": 18.5,
-      "unit": "°C",
+      "unit": "\u00b0C",
       "description": "Annual average temperature"
     },
     "airQuality": {
       "value": 65,
       "unit": "AQI",
-      "description": "Air Quality Index (0-100, lower is better)"
+      "description": "Air Quality Index (0-100, lower is better) (illustrative value)"
     },
     "vegetationPercentage": {
       "value": 12.3,
       "unit": "%",
-      "description": "Percentage of urban area covered by vegetation"
+      "description": "Percentage of urban area covered by vegetation (illustrative value)"
     },
     "cityScore": {
       "value": 7.8,
       "unit": "/10",
-      "description": "Overall environmental health score"
+      "description": "Overall environmental health score (illustrative value)"
     }
   }
 }

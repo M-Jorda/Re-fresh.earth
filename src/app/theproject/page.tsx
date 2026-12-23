@@ -366,7 +366,7 @@ function VegetationBar({ value }: { value: number }) {
           <div className="absolute inset-0 bg-white/20 animate-pulse"></div>
         </div>
       </div>
-      <p className="text-xs text-gray-300 drop-shadow-lg text-left">Percentage of urban area covered by vegetation</p>
+      <p className="text-xs text-gray-300 drop-shadow-lg text-left">Percentage of urban area covered by vegetation (illustrative value)</p>
     </div>
   )
 }
