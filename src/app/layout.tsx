@@ -35,6 +35,9 @@ export default function RootLayout({
     <html lang="en" className="scroll-smooth">
       <body className={`${inter.className} antialiased`}>
         {children}
+        <p className="fixed bottom-2 left-2 z-50 max-w-[90vw] rounded bg-black/80 px-3 py-1.5 text-xs text-white">
+          Hackathon proof of concept: the cooling effect is an approximation, the machine-learning model is not built.
+        </p>
       </body>
     </html>
   );

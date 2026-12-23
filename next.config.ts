@@ -1,5 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // Démo hébergée en statique (Firebase Hosting)
+  output: 'export',
   async headers() {
     return [
       {
